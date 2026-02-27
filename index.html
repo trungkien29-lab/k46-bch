@@ -500,6 +500,8 @@
     </div>
 
     <script>
+        localStorage.removeItem('players');
+        localStorage.removeItem('formation');
         // ---------- DỮ LIỆU ----------
         const DEFAULT_PLAYERS = [
             { id: Date.now() - 10000, name: 'Lê Văn Nam', number: 1, goals: 0, assists: 0, position: 'Thủ môn', avatar: '' },
@@ -841,4 +843,5 @@
         renderFormation();
     </script>
 </body>
+
 </html>
